@@ -1,50 +1,51 @@
-# 📶 LatencyWatch
+# LatencyWatch
 
 **Know your ping. Track the lag. Keep your server responsive.**
 
-LatencyWatch is a lightweight, precise plugin designed to monitor player latency in real time, display ping values with clarity, and help server admins spot connection issues before they become gameplay problems.
+LatencyWatch is a lightweight plugin designed to monitor player latency in real time, display ping values clearly, and help server administrators identify connection issues before they affect gameplay.
 
-Whether you're running an SMP, PvP arena, or a community hub, LatencyWatch gives you the tools to keep your server smooth and your players informed.
-
----
-
-## ✨ Features
-
-- 📊 View your ping and other players pings with precision
-- 📋 List all online players with their current latency
-- 🔄 Reload configuration instantly with `/latencywatchreload`
-- 🧠 Smart command system: `/ping`, `/pinglist`, and more
-- ⚙️ Clean YAML config with customizable options
-- 🧰 No performance impact, no external dependencies
+Whether you're running an SMP, a PvP arena, or a community hub, LatencyWatch provides a simple way to monitor network latency and keep players informed about their connections.
 
 ---
 
-## 💡 Why use LatencyWatch?
+## Features
 
-Because lag ruins gameplay, and guessing isn’t good enough. LatencyWatch doesn’t flood your chat or clutter your screen. It quietly delivers accurate ping data when you need it, where you need it.
-
-Whether you're troubleshooting a lag spike, checking your own connection, or monitoring your players, LatencyWatch makes latency visible and manageable.
-
----
-
-## ✅ Tested & Supported
-
-- 🧩 Works with Paper, Spigot, Purpur, Bukkit, Folia
-- 🧪 Fully tested on Minecraft `1.18+`
-- ☕ Requires **Java 17 or higher**
-- 🔁 Plug, reload, monitor, no restart required
+- View your own ping and check the latency of other players.
+- Display a list of all online players alongside their current latency.
+- Reload the plugin configuration instantly using `/latencywatchreload`.
+- Convenient command system featuring `/ping`, `/pinglist`, and more.
+- Clean YAML configuration with customizable options.
+- Lightweight design with no external dependencies.
 
 ---
 
-## 📄 License & Support
+## Why use LatencyWatch?
 
-This project is released under the [MIT License](https://github.com/RickPerix/latencywatch/blob/main/LICENSE)
+Lag can significantly affect gameplay, and guessing the cause of connection issues isn't enough. LatencyWatch provides clear and accessible ping information without flooding the chat or cluttering the player interface.
 
-Need help or want to report an issue? Reach out on Discord: `https://discord.gg/b4MFEa7tkP`
+Whether you're investigating connection problems, checking your own latency, or monitoring the connections of players on your server, LatencyWatch makes network latency easier to understand and monitor.
 
 ---
 
-Crafted with care by **RickPerix** 🛠
+## Tested & Supported
 
-Enjoy LatencyWatch!   
+- Compatible with Paper, Spigot, Purpur, Bukkit, and Folia.
+- Tested with Minecraft `1.18+`.
+- Requires **Java 17 or higher**.
+- Configuration changes can be applied through a plugin reload without restarting the server.
+
+---
+
+## License & Support
+
+This project is released under the [MIT License](https://github.com/RickPerix/latencywatch/blob/main/LICENSE).
+
+Need help or want to report an issue? Join the Discord server:
+
+`https://discord.gg/b4MFEa7tkP`
+
+---
+
+Crafted by **RickPerix**.
+
 **Simple. Smart. Stable.**
