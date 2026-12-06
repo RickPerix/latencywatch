@@ -6,8 +6,8 @@ Security updates are provided for the latest stable versions of LatencyWatch.
 
 | Version | Security Updates |
 |---|---|
-| Latest Versions | Supported |
-| Older Versions | Not Supported |
+| Latest Versions | ✅ |
+| Older Versions | ❌ |
 
 LatencyWatch receives security fixes and improvements as part of new stable releases. Older versions may no longer receive security updates or maintenance.
 
